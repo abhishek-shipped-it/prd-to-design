@@ -3,3 +3,5 @@ dist/
 *.db
 uploads/
 .DS_Store
+data.db-shm
+data.db-wal
